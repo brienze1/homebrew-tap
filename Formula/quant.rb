@@ -1,8 +1,8 @@
 class Quant < Formula
   desc "Desktop application for quantitative development workflows"
   homepage "https://github.com/brienze1/quant"
-  url "https://github.com/brienze1/quant/archive/refs/tags/v3.1.72.tar.gz"
-  sha256 "a9676448d70d7f7cc4320bb0e287e0f989220ed70e04b137226d05b8db502f94"
+  url "https://github.com/brienze1/quant/archive/refs/tags/v3.1.73.tar.gz"
+  sha256 "9f48eac4095865b6b9a8fdf20d7ffc51fb4503bd83ca9444e0c33ac3d1bdba96"
   license "MIT"
 
   depends_on "go" => :build
